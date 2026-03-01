@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3072",
+    "slug": "medals",
+    "title": "Medals",
+    "content": "<span><strong>Prof.R.N.Tiwari Gold Medal</strong></span>\n\n<span><strong>Prof.Vineeta Agrawal Gold Medal â ââââââ</strong></span>\n\n<span><strong>Prof.Satya Sheel Gold Medal</strong></span>"
+  },
+  {
+    "id": "3181",
+    "slug": "mnnit-academic-calendar",
+    "title": "MNNIT Academic Calendar",
+    "content": "<a href=\"http://eedmnnit.in/wp-content/uploads/2025/09/Modified-Academic-Calendar-2025-26.pdf\">Modified-Academic-Calendar-2025-26</a>\n\n<iframe src=\"https://calendar.google.com/calendar/embed?height=300&amp;wkst=1&amp;bgcolor=%23ffffff&amp;ctz=Asia%2FKolkata&amp;title=MNNIT Academic Calendar&amp;mode=MONTH&amp;src=bW5uaXQuYWNhbEBnbWFpbC5jb20&amp;color=%23039BE5\" frameborder=\"0\" scrolling=\"no\"></iframe>"
+  },
+  {
+    "id": "3888",
+    "slug": "academic-committees",
+    "title": "Academic Committees",
+    "content": "<strong><a href=\"https://eedmnnit.in/?page_id=2359\" target=\"_blank\" rel=\"noopener\">DDPCÂ&nbsp;</a>(Departmental Doctoral Programme Committee)</strong>\n\n<strong><a href=\"https://eedmnnit.in?page_id=2356\" target=\"_blank\" rel=\"noopener\">DMPC</a> (Departmental Masters Programme Committee)</strong>\n\n<strong><a href=\"https://eedmnnit.in/?page_id=2354\" target=\"_blank\" rel=\"noopener\">DUGC</a> (Departmental Undergraduate Programme Committee)</strong>"
+  },
+  {
+    "id": "3897",
+    "slug": "lab-manuals",
+    "title": "Lab Manuals",
+    "content": "<span><strong><a href=\"/?page_id=600\" target=\"_blank\" rel=\"noopener\"><span>ADVANCED PROTECTION LAB</span></a></strong></span>\n\n<span><strong><a href=\"/?page_id=602\" target=\"_blank\" rel=\"noopener\">ELECTRICAL DRIVES LAB (M.TECH.)</a></strong></span>\n\n<span><strong><a href=\"/?page_id=605\" target=\"_blank\" rel=\"noopener\">ELECTRICAL AND ELECTRONICS ENGINEERING LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=607\" target=\"_blank\" rel=\"noopener\">ELECTRICAL MACHINES-1 LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=609\" target=\"_blank\" rel=\"noopener\">ELECTRICAL MACHINES-2 LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=3876\" target=\"_blank\" rel=\"noopener\">EE-16204 ELECTRICAL MACHINES-2 LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=611\" target=\"_blank\" rel=\"noopener\">INSTRUMENTATION LAB (B.TECH.)</a></strong></span>\n\n<span><strong><a href=\"/?page_id=613\" target=\"_blank\" rel=\"noopener\">NETWORKS LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=615\" target=\"_blank\" rel=\"noopener\">POWER SYSTEM 1 LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=617\" target=\"_blank\" rel=\"noopener\">POWER SYSTEM 2 LAB</a></strong></span>\n\n<span><strong><a href=\"/?page_id=3965\" target=\"_blank\" rel=\"noopener\">POWER ELECTRONICS LAB</a></strong></span>\n\n<span><strong><a href=\"?page_id=4454\" target=\"_blank\" rel=\"noopener\">ADVANCED POWER ELECTRONICS LAB</a></strong></span>\n\n<a title=\"Vi Microsystems PE Trainer ITB-PE16 Manual\" href=\"https://eedmnnit.in/?page_id=4376\" target=\"_blank\" rel=\"noopener\">Vi Microsystems PE Trainer ITB-PE16 Manual</a>\n\n&nbsp;"
+  },
+  {
+    "id": "3900",
+    "slug": "academic-documents",
+    "title": "Academic Documents",
+    "content": "<a href=\"https://eedmnnit.in/?page_id=2875\" target=\"_blank\" rel=\"noopener\">Ordinances</a>\n\n<a href=\"https://eedmnnit.in/?page_id=2877\" target=\"_blank\" rel=\"noopener\">Syllabus</a>\n\n&nbsp;"
+  },
+  {
+    "id": "2913",
+    "slug": "academics-overview",
+    "title": "Academics",
+    "content": "<p>&nbsp;</p>\n<p>&nbsp;</p>\n    "
+  },
+  {
+    "id": "2911",
+    "slug": "ug-pg-labs-software-tools",
+    "title": "UG /PG Labs & Software Tools",
+    "content": "<h3><strong>List of Teaching Labs</strong></h3>\n<ul>\n<li><strong><em>Control Lab</em></strong></li>\n<li><strong><em>Electrical Machines Lab</em></strong></li>\n<li><strong><em>Power System Lab</em></strong></li>\n<li><strong><em>Power Electronics and Drives Lab</em></strong></li>\n<li><strong><em>High Voltage Lab</em></strong></li>\n<li><strong><em>Computational Research Unit</em></strong></li>\n<li><strong><em>Simulation Lab</em></strong></li>\n<li><strong><em>Virtual Instrumentation Lab</em></strong></li>\n</ul>\n<h3><strong>Software Tools</strong></h3>\n<ul>\n<li><strong><em>Matlab-2021-Campus-Wide-Academic-License-and-Remote-access</em></strong></li>\n<li><strong><em>PSCAD Ver 5.01</em></strong></li>\n<li><strong><em>DigSILENT PowerFactory</em></strong></li>\n<li><strong><em>LabVIEW</em></strong></li>\n<li><strong><em>​​​​​​​PLECS</em></strong></li>\n<li><strong><em>Simba</em></strong></li>\n</ul>\n    "
+  },
+  {
+    "id": "forms_missing_9999",
+    "slug": "forms",
+    "title": "Forms & Downloads",
+    "content": "\n            <div class=\"p-8 text-center bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-dashed border-slate-300 dark:border-slate-700\">\n                <p class=\"text-slate-500 italic mb-4\">The Forms and Downloads are currently unavailable from the source server. Please check back later or update the JSON directly.</p>\n                <table>\n                    <thead>\n                        <tr>\n                            <th>S.No.</th>\n                            <th>Form Title</th>\n                            <th>Description</th>\n                            <th>Download Link</th>\n                        </tr>\n                    </thead>\n                    <tbody>\n                        <tr>\n                            <td>1.</td>\n                            <td>[Data Pending Migration]</td>\n                            <td>-</td>\n                            <td>-</td>\n                        </tr>\n                    </tbody>\n                </table>\n            </div>\n        "
+  }
+]
